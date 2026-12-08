@@ -3,7 +3,7 @@
 Full-stack engineer from Pokhara, Nepal. I build TypeScript products end to end, from React/Next.js frontends to Node.js APIs, realtime features and AI agent workflows.
 
 - 🌐 Portfolio: [samirkhanal.is-a.dev](https://samirkhanal.is-a.dev)
-- 💼 LinkedIn: [samir-khanal-dev](https://www.linkedin.com/in/samir-khanal-dev)
+- 💼 LinkedIn: [samir-khanal](https://www.linkedin.com/in/samir-khanal-713b68281/)
 - ✉️ Email: khanalsamirwork@gmail.com
 
 ## Experience
